@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Video bài giảng Toán</title>
+<style>
+:root{--n:#14265c;--b:#1c63c4;--o:#cf6400;--m:#5b6684;--v:#dbe2f2;--nen:#f7f9ff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--nen);color:var(--n);font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--o);outline-offset:2px}
+.khung{max-width:1040px;margin:0 auto;padding:22px 16px 48px}
+h1{font-size:clamp(26px,5vw,36px);line-height:1.2;margin:0 0 4px;text-wrap:balance}
+h2{font-size:21px;line-height:1.3;margin:28px 0 14px}
+.chuong{margin-top:40px;border:1px solid var(--v);border-radius:16px;background:#eef3fc;overflow:hidden;scroll-margin-top:12px}
+.chuong+.chuong{margin-top:64px}
+.chuong>h2{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 18px;margin:0;padding:16px 22px;background:var(--n);color:#fff;font-size:clamp(32px,7vw,42px);line-height:1.15;font-weight:800}
+.chuong>h2 small{color:#dfe7fb;font-size:clamp(17px,3vw,20px);font-weight:600}
+.chuong>.luoi{padding:28px 22px 32px}
+.muc{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.muc button{flex:1 1 280px;min-height:52px;padding:10px 16px;border:2px solid var(--b);border-radius:12px;background:#fff;color:var(--n);font:inherit;font-size:24px;line-height:1.25;font-weight:800;text-align:left;cursor:pointer}
+.muc button:hover{background:#e6eefc}.muc small{display:block;color:var(--m);font-weight:500;font-size:16px}
+@media(max-width:520px){.chuong{margin-left:-6px;margin-right:-6px}.chuong>.luoi{padding:18px 12px 24px}.chuong>h2{padding:16px}}
+h2 small{display:block;font-size:15px;font-weight:600;color:var(--m)}
+.phanmuc+.phanmuc{margin-top:88px}
+.tenmuc{margin:36px 0 0;font-size:clamp(34px,8vw,48px);line-height:1.15;font-weight:800;color:var(--b);scroll-margin-top:12px}
+.nc .tenmuc{color:var(--o)}.nc .chuong>h2{background:#8a3f00}.nc .chuong{background:#fff4e8}.nc .muc button{border-color:var(--o)}.nc .ten i{background:var(--o)}
+.tenmuc small{display:block;font-size:17px;line-height:1.4;font-weight:500;color:var(--m);margin-top:4px}
+.nho{font-size:19px}.phanmuc .tenmuc:only-child{margin-top:0}.nho2{font-size:15px}
+p{margin:0}.mo{color:var(--m)}
+.luoi{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,400px),1fr));gap:44px 36px}
+.the{display:flex;flex-direction:column;background:#fff;border:1px solid var(--v);border-radius:12px;overflow:hidden}
+.the:hover{border-color:var(--b)}
+.hinh{position:relative;display:block;aspect-ratio:16/9;background:#e9eefa}
+.hinh img{width:100%;height:100%;display:block;object-fit:cover}
+.hinh b{position:absolute;right:10px;bottom:10px;background:var(--n);color:#fff;font-size:17px;font-weight:700;padding:3px 10px;border-radius:6px;font-variant-numeric:tabular-nums}
+.ten{display:flex;align-items:center;gap:12px;padding:14px 16px;font-size:clamp(23px,5vw,26px);line-height:1.2;font-weight:800}
+.ten i{flex:none;width:42px;height:42px;border-radius:50%;background:var(--b);color:#fff;font-style:normal;font-size:23px;line-height:42px;text-align:center}
+.ta{display:block;padding:11px 16px 14px;color:#43507a;font-size:15px;line-height:1.45}
+.ve{display:inline-flex;align-items:center;min-height:44px;color:var(--b);font-weight:600}
+video{width:100%;aspect-ratio:16/9;background:#000;border-radius:10px;display:block;margin:14px 0 16px}
+.phan{list-style:none;margin:0;padding:0;background:#fff;border:1px solid var(--v);border-radius:12px;overflow:hidden}
+.phan li+li{border-top:1px solid var(--v)}
+.phan button{display:flex;gap:14px;width:100%;min-height:48px;padding:10px 16px;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.phan button:hover{background:#eef3fd}
+.phan span{color:var(--b);font-weight:600;min-width:46px;font-variant-numeric:tabular-nums}
+.phan [aria-current]{background:#fff3e6;font-weight:600}.phan [aria-current] span{color:var(--o)}
+.tiep{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.tiep a{flex:1 1 240px;background:#fff;border:1px solid var(--v);border-radius:12px;padding:12px 16px;font-weight:600}
+.tiep a:hover{border-color:var(--b)}.tiep small{display:block;color:var(--m);font-weight:400}
+#loi{margin:0 0 16px;padding:12px 16px;border:1px solid #d9a3a3;border-radius:10px;background:#fdf1f1}
+[hidden]{display:none!important}
+html{scroll-padding-top:12px}
+.tren{position:sticky;top:0;z-index:5;padding:6px 12px;background:#fff;border-bottom:1px solid var(--v)}
+.mb-nut{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 14px;border:0;border-radius:8px;background:none;color:var(--n);font:inherit;font-weight:700;cursor:pointer}
+.mb-nut:hover,.cay button:hover,.cay a:hover{background:#e6eefc}
+.mb-nut svg,.cay svg{flex:none;width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+#ben{position:fixed;inset:0 auto 0 0;z-index:20;width:min(330px,88vw);display:flex;flex-direction:column;background:#fff;border-right:1px solid var(--v);visibility:hidden;transform:translateX(-100%);transition:transform .18s,visibility .18s}
+body.mb #ben{visibility:visible;transform:none}
+.dau{display:flex;align-items:center;justify-content:space-between;padding:6px 8px;border-bottom:1px solid var(--v)}
+.dau a{display:flex;align-items:center;min-height:44px;padding:0 10px;font-weight:700;border-radius:8px}
+.dau a:hover{background:#e6eefc}
+.cay{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:8px 8px 32px}
+.cay ul{list-style:none;margin:0;padding:0}
+.cay button,.cay a{display:flex;align-items:center;gap:8px;min-height:44px;padding:6px 10px;border:0;border-radius:8px;background:none;color:inherit;font:inherit;line-height:1.3;text-align:left;cursor:pointer}
+.cay .mo-dong{width:100%;justify-content:space-between}
+.cay svg{transition:transform .15s;color:var(--m)}.cay [aria-expanded=true]>svg{transform:rotate(90deg)}
+.c-muc+.c-muc{margin-top:14px}
+.c-muc>.mo-dong{font-size:20px;font-weight:800;color:var(--b)}.c-muc.nc>.mo-dong{color:var(--o)}
+.c-ch>.mo-dong{font-weight:700}.c-ch small{display:block;color:var(--m);font-size:14px;font-weight:500}
+.c-ch>ul{margin:0 0 8px 12px;padding-left:6px;border-left:2px solid var(--v)}
+.hang{display:flex}.hang a{flex:1;min-width:0;font-size:16px}.hang button{flex:none;width:44px;justify-content:center;padding:0}
+.hang.dang{border-radius:8px;background:#e6eefc}.hang.dang a{font-weight:700}
+.c-vd>ul{margin:0 0 8px 14px}
+.c-vd>ul button{width:100%;min-height:40px;align-items:baseline;font-size:15px;color:#43507a}
+.c-vd>ul span{flex:none;min-width:40px;color:var(--b);font-size:14px;font-variant-numeric:tabular-nums}
+.c-vd>ul [aria-current]{background:#fff3e6;color:var(--n);font-weight:600}
+#man{position:fixed;inset:0;z-index:15;background:rgba(20,38,92,.4);display:none}
+@media(max-width:999px){body.mb #man{display:block}body.mb{overflow:hidden}html{scroll-padding-top:68px}}
+@media(min-width:1000px){body.mb{padding-left:330px}body.mb .tren{display:none}#ben{width:330px}}
+@media(prefers-reduced-motion:reduce){#ben,.cay svg{transition:none}}
+</style></head><body>
+<aside id="ben" aria-label="Mục lục video"><div class="dau"><a href="#">Tất cả video</a><button class="mb-nut" id="dong" type="button" aria-label="Thu mục lục"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6M20 6l-6 6 6 6"/></svg></button></div><nav class="cay" id="cay"></nav></aside>
+<div id="man"></div>
+<div class="tren"><button class="mb-nut" id="mo" type="button" aria-controls="ben" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>Mục lục</button></div>
+<main class="khung" id="k"></main>
+<script>
+const DS=[{"muc": "Nâng cao", "ten": "Nguyên hàm - Tích phân", "lop": "Toán 12", "so": 4, "video": [{"id": "nc-4-kien-thuc", "ten": "Kiến thức và tư duy", "ta": "Đi qua 16 dạng, từ kỹ thuật tính nguyên hàm đến hàm ẩn, diện tích và thể tích. Mỗi dạng chỉ cách đưa bài lạ về bài đã biết, cuối video có phần bài khó.", "tl": "Sách lý thuyết HK2 nâng cao, từ trang 1", "ma": "3ff41784", "dai": 2079, "phan": [[0.0, "Công thức cần thuộc"], [55.7, "Dạng 1: Đưa về bảng công thức"], [133.1, "Dạng 2: Hàm hợp bậc nhất"], [215.9, "Dạng 3: Đổi biến"], [300.5, "Dạng 4: Khử căn"], [386.3, "Dạng 5: Nguyên hàm từng phần"], [483.6, "Chọn kỹ thuật nào"], [537.6, "Dạng 6: Tìm hằng số C"], [638.7, "Dạng 7: Hàm ẩn"], [760.2, "Dạng 8: Tính tích phân trực tiếp"], [856.9, "Dạng 9: Đổi biến, từng phần có cận"], [913.2, "Dạng 10: Tích phân của f′"], [1041.0, "Dạng 11: Đổi biến với hàm ẩn"], [1136.0, "Dạng 12: Trong đề có sẵn tích phân"], [1221.5, "Dạng 13: Từng phần với hàm ẩn"], [1286.9, "Dạng 14: Diện tích, quãng đường"], [1378.2, "Dạng 15: Diện tích giữa hai đường"], [1479.5, "Dạng 16: Thể tích"], [1601.4, "Gặp bài lạ hẳn"], [1642.2, "Bài khó: đổi góc nhìn"], [1777.5, "Bài khó: hàm số giấu mặt"], [1905.7, "Bài khó: thực tế"], [2054.0, "Nhìn lại"]]}, {"id": "nc-4-luyen-tap", "ten": "Luyện tập", "ta": "Chữa 55 bài theo đúng thứ tự các dạng, phần lớn ở mức vận dụng và vận dụng cao. Em nên bấm dừng, tự làm rồi mới xem lời giải.", "tl": "Sách bài tập HK2 nâng cao, từ trang 2", "ma": "d1b0f3ab", "dai": 2445, "phan": [[0.0, "Dạng 1, 2: Đưa về bảng công thức"], [109.2, "Dạng 3, 4: Đổi biến, khử căn"], [237.4, "Dạng 5: Nguyên hàm từng phần"], [373.2, "Dạng 6: Tìm hằng số C"], [509.6, "Dạng 7: Hàm ẩn"], [679.9, "Dạng 8, 9: Tính tích phân, đổi cận"], [822.7, "Dạng 10: Tích phân của f′"], [944.1, "Dạng 11: Đổi biến với hàm ẩn"], [1064.1, "Dạng 12, 13: Tích phân có sẵn trong đề"], [1205.0, "Dạng 14: Diện tích, quãng đường"], [1358.1, "Dạng 15: Diện tích giữa hai đường"], [1482.8, "Dạng 15: Diện tích trong bài thực tế"], [1648.5, "Dạng 16: Thể tích"], [1763.3, "Dạng 16: Thể tích, hỏi khác đi"], [1916.0, "Bài lạ: tìm ra hàm số"], [2062.2, "Bài lạ: gần như không phải tính"], [2175.6, "Bài lạ: hình và khối"], [2348.1, "Bài tổng hợp"], [2426.4, "Nhìn lại"]]}]}, {"muc": "Nâng cao", "ten": "Tọa độ trong không gian Oxyz", "lop": "Toán 12", "so": 5, "video": [{"id": "nc-5-kien-thuc", "ten": "Kiến thức và tư duy", "ta": "Đi qua 15 dạng về mặt phẳng, đường thẳng, góc, mặt cầu và bài lớn nhất, nhỏ nhất. Có phần gắn hệ trục vào hình, bài thực tế và bài khó.", "tl": "Sách lý thuyết HK2 nâng cao, từ trang 61", "ma": "4245db30", "dai": 1997, "phan": [[0.0, "Kiến thức nền"], [59.6, "Dạng 1: Một điểm và một pháp tuyến"], [152.7, "Dạng 2: Đoạn chắn"], [244.7, "Dạng 3: Chưa có pháp tuyến"], [337.4, "Dạng 4: Tìm vectơ chỉ phương"], [414.2, "Dạng 5: Đường thẳng cắt đường khác"], [519.2, "Dạng 6: Hình chiếu và đối xứng"], [609.6, "Bắt đầu từ đâu"], [659.8, "Dạng 7: Vị trí tương đối và khoảng cách"], [758.0, "Dạng 8: Góc"], [836.8, "Dạng 9: Tìm tâm mặt cầu"], [931.1, "Dạng 10: Mặt cầu bị cắt"], [1027.8, "Dạng 11: Tiếp xúc và tiếp tuyến"], [1115.7, "Dạng 12: Xa nhất, gần nhất"], [1202.4, "Dạng 13: Tổng khoảng cách, tổng bình phương"], [1307.9, "Dạng 14: Gắn hệ trục vào hình"], [1388.7, "Dạng 15: Bài thực tế"], [1480.6, "Bài khó: tìm thứ đứng yên"], [1634.9, "Bài khó: cực trị lạ"], [1805.1, "Bài khó: thực tế"], [1965.0, "Nhìn lại"]]}, {"id": "nc-5-luyen-tap", "ten": "Luyện tập", "ta": "Chữa 46 bài theo từng dạng, từ câu khởi động đến bài vận dụng cao và câu đúng sai kiểu đề thi. Cuối video nhắc những chỗ hay mất điểm.", "tl": "Sách bài tập HK2 nâng cao, từ trang 245", "ma": "a54cfb61", "dai": 1255, "phan": [[0.0, "Khởi động"], [49.9, "Dạng 2: Đoạn chắn và đếm mặt phẳng"], [128.5, "Dạng 3: Hai trường hợp, phần nằm giữa"], [204.6, "Dạng 4: Đường thẳng"], [295.2, "Dạng 6: Pháp tuyến và tia phản xạ"], [347.7, "Dạng 7: Khoảng cách và chuyển động"], [429.5, "Dạng 8: Góc"], [505.6, "Dạng 9: Tìm tâm mặt cầu"], [580.2, "Dạng 10: Mặt cầu bị cắt"], [648.2, "Dạng 11: Tiếp tuyến"], [729.8, "Dạng 12: Chặn rồi tìm dấu bằng"], [803.7, "Dạng 13: Đường gấp khúc"], [879.0, "Dạng 14: Gắn hệ trục"], [958.9, "Dạng 15: Bài thực tế"], [1045.8, "Bài khó: thứ không đổi"], [1139.6, "Câu đúng sai kiểu đề thi"], [1238.2, "Chỗ hay mất điểm"]]}]}, {"muc": "Nâng cao", "ten": "Xác suất có điều kiện", "lop": "Toán 12", "so": 6, "video": [{"id": "nc-6-kien-thuc", "ten": "Kiến thức và tư duy", "ta": "Đi qua 11 dạng, từ đếm, thu hẹp không gian mẫu đến toàn phần, Bayes. Tập đọc đúng đề, chọn đúng dạng và làm các bài dễ bị đánh lừa.", "tl": "Sách lý thuyết HK2 nâng cao, từ trang 121", "ma": "ee9a9a67", "dai": 1471, "phan": [[0.0, "Công thức cần thuộc"], [31.6, "Dạng 1: Đếm cho đúng"], [125.8, "Dạng 2: Thu hẹp không gian mẫu"], [229.1, "Dạng 3: Dịch câu chữ, đừng nhầm chiều"], [332.6, "Dạng 4: Điền bốn phần"], [418.0, "Dạng 5: Nhân qua nhiều bước"], [496.6, "Dạng 6: Độc lập"], [594.4, "Dạng 7: Xác suất toàn phần"], [677.1, "Dạng 8: Bayes"], [777.6, "Dạng 9: Thông tin đến từ đâu"], [875.3, "Dạng 10: Cập nhật nhiều lần"], [972.4, "Dạng 11: Trạng thái lặp lại"], [1078.5, "Chọn dạng nào"], [1096.5, "Bài khó: nhìn vào chỗ khác"], [1236.6, "Bài khó: thông tin đánh lừa"], [1346.5, "Bài khó: lớn nhất và ràng buộc"], [1457.4, "Nhìn lại"]]}, {"id": "nc-6-luyen-tap", "ten": "Luyện tập", "ta": "Chữa 44 bài theo từng dạng, có bài khó về đường đi, vòng quay và câu đúng sai kiểu đề thi. Cuối video nhắc những chỗ hay mất điểm.", "tl": "Sách bài tập HK2 nâng cao, từ trang 299", "ma": "d344f007", "dai": 1262, "phan": [[0.0, "Khởi động"], [69.4, "Dạng 1: Chọn đúng thứ để đếm"], [141.3, "Dạng 1: Đổi thành bài đếm quen"], [220.9, "Dạng 1: Đếm: bài lạ"], [288.9, "Dạng 2: Thu hẹp không gian mẫu"], [378.9, "Dạng 4: Bốn phần và ràng buộc"], [452.3, "Dạng 5: Nhân qua nhiều bước"], [540.9, "Dạng 6: Độc lập"], [620.3, "Dạng 7: Xác suất toàn phần"], [712.8, "Dạng 8: Bayes, đọc kĩ câu hỏi"], [810.5, "Dạng 9: Thông tin đến từ đâu, cập nhật"], [897.4, "Dạng 11: Trạng thái lặp lại"], [976.2, "Bài khó: lớn nhất và chiến thuật"], [1044.1, "Bài khó: đường đi và vòng quay"], [1132.4, "Câu đúng sai kiểu đề thi"], [1244.6, "Chỗ hay mất điểm"]]}]}];
+const MUC=[['Cơ bản','cb','Học từ đầu, nắm công thức và làm được bài nhận biết, thông hiểu.'],['Nâng cao','nc','Dành cho học sinh khá, giỏi, luyện lối tư duy và bài vận dụng.']].map(([ten,ma,ta])=>({ten,ma,ta,ch:DS.filter(c=>(c.muc||'Cơ bản')===ten)})).filter(m=>m.ch.length);
+const tat=DS.flatMap(c=>c.video.map(v=>({...v,c}))),k=document.getElementById('k');
+const TT='Video bài giảng Toán'+(MUC.length===1?' - '+MUC[0].ten:'');
+const g=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
+// Thanh mục lục: mức > chương > video > nội dung
+const cay=document.getElementById('cay'),rong=matchMedia('(min-width:1000px)'),MT='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>';let tua=null;
+cay.innerHTML='<ul>'+MUC.map(m=>`<li class="c-muc ${m.ma}"><button type="button" class="mo-dong" aria-expanded="true">${m.ten}${MT}</button><ul>${m.ch.map(c=>`<li class="c-ch"><button type="button" class="mo-dong" aria-expanded="false"><span>Chương ${c.so}<small>${c.ten}</small></span>${MT}</button><ul hidden>${c.video.map((v,i)=>`<li class="c-vd" data-v="${v.id}"><div class="hang"><a href="#${v.id}">${i+1}. ${v.ten}</a><button type="button" aria-expanded="false" aria-label="Nội dung video ${v.ten}">${MT}</button></div><ul hidden>${v.phan.map(p=>`<li><button type="button" data-t="${p[0]}"><span>${g(p[0])}</span>${p[1]}</button></li>`).join('')}</ul></li>`).join('')}</ul></li>`).join('')}</ul></li>`).join('')+'</ul>';
+const xo=(b,co)=>{b.setAttribute('aria-expanded',co);(b.closest('.hang')||b).nextElementSibling.hidden=!co};
+const ben=(co,nho)=>{document.body.classList.toggle('mb',co);document.getElementById('mo').setAttribute('aria-expanded',co);if(nho&&rong.matches)try{localStorage.setItem('mucluc',co?'1':'0')}catch(e){}};
+const benDau=()=>{let co=rong.matches;try{if(co&&localStorage.getItem('mucluc')==='0')co=false}catch(e){}ben(co)};
+document.getElementById('mo').onclick=()=>{ben(true,true);document.getElementById('dong').focus()};
+document.getElementById('dong').onclick=()=>{ben(false,true);document.getElementById('mo').focus()};
+document.getElementById('man').onclick=()=>ben(false);
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!rong.matches&&document.body.classList.contains('mb')){ben(false);document.getElementById('mo').focus()}});
+rong.addEventListener('change',benDau);benDau();
+document.getElementById('ben').onclick=e=>{const b=e.target.closest('button,a');if(!b)return;
+ if(b.hasAttribute('aria-expanded'))return xo(b,b.getAttribute('aria-expanded')!=='true');
+ if(b.dataset.t){const id=b.closest('.c-vd').dataset.v;if(location.hash.slice(1)===id)nhay(+b.dataset.t);else{tua=+b.dataset.t;location.hash=id}}
+ if((b.dataset.t||b.tagName==='A')&&!rong.matches)ben(false)};
+function nhay(t){const el=document.getElementById('v');el.currentTime=t;if(el.readyState<1)el.addEventListener('loadedmetadata',()=>{el.currentTime=t},{once:true});el.play().catch(()=>{});el.scrollIntoView({block:'start'})}
+function chonCay(id){cay.querySelectorAll('.dang').forEach(x=>x.classList.remove('dang'));cay.querySelectorAll('[aria-current]').forEach(x=>x.removeAttribute('aria-current'));
+ const li=id&&cay.querySelector(`[data-v="${id}"]`);if(!li)return[];const h=li.firstElementChild;h.classList.add('dang');h.firstElementChild.setAttribute('aria-current','page');
+ xo(h.lastElementChild,true);xo(li.closest('.c-ch').firstElementChild,true);xo(li.closest('.c-muc').firstElementChild,true);
+ const y=h.getBoundingClientRect().top-cay.getBoundingClientRect().top;if(y<0||y>cay.clientHeight*.6)cay.scrollTop+=y-60;
+ return[...li.querySelectorAll('[data-t]')]}
+function trangChu(){chonCay();document.title=TT;
+ k.innerHTML='<h1 class="nho">'+TT+'</h1><p class="mo nho2">Chọn một video để xem. Chuẩn bị sẵn sách, giấy nháp và máy tính.</p>'+(MUC.length>1?`<nav class="muc" aria-label="Chọn mức">${MUC.map(m=>`<button type="button" data-d="${m.ma}">${m.ten}<small>${m.ta}</small></button>`).join('')}</nav>`:'')+MUC.map(m=>`<div class="phanmuc ${m.ma}"><h2 class="tenmuc" id="${m.ma}">${m.ten}<small>${m.ta}</small></h2><nav class="muc" aria-label="Chọn chương, phần ${m.ten}">${m.ch.map(c=>`<button type="button" data-d="${m.ma}-${c.so}">Chương ${c.so}<small>${c.ten} · ${c.video.length} video</small></button>`).join('')}</nav>${m.ch.map(c=>`<section class="chuong" id="${m.ma}-${c.so}"><h2>Chương ${c.so}<small>${c.ten}</small></h2><div class="luoi">${c.video.map((v,i)=>`<a class="the" href="#${v.id}"><span class="ten"><i>${i+1}</i>${v.ten}</span><span class="hinh"><img src="${v.id}.jpg" alt="" width="960" height="540"><b>${g(v.dai)}</b></span><span class="ta">${v.ta}</span></a>`).join('')}</div></section>`).join('')}</div>`).join('');k.querySelectorAll('.muc button').forEach(b=>b.onclick=()=>document.getElementById(b.dataset.d).scrollIntoView())}
+function trangXem(v){document.title=v.ten+' - '+TT;const ds=v.c.video,i=ds.findIndex(x=>x.id===v.id),tr=ds[i-1],sa=ds[i+1];
+ k.innerHTML=`<a class="ve" href="#">← Tất cả video</a><h1>${i+1}. ${v.ten}</h1><p class="mo">${v.c.muc||'Cơ bản'} · Chương ${v.c.so} · ${v.tl} · ${g(v.dai)}</p>
+ <video id="v" controls playsinline preload="metadata" poster="${v.id}.jpg" src="${v.id}.mp4?${v.ma}"></video>
+ <p id="loi" hidden>Video chưa tải được. Em kiểm tra mạng rồi tải lại trang.</p>
+ <h2>Các phần trong video</h2><ol class="phan">${v.phan.map(p=>`<li><button type="button" data-t="${p[0]}"><span>${g(p[0])}</span>${p[1]}</button></li>`).join('')}</ol>
+ <nav class="tiep">${tr?`<a href="#${tr.id}"><small>Video trước</small>${tr.ten}</a>`:''}${sa?`<a href="#${sa.id}"><small>Video tiếp theo</small>${sa.ten}</a>`:''}</nav>`;
+ const el=document.getElementById('v'),nut=[...k.querySelectorAll('.phan button')],nut2=chonCay(v.id);
+ const danh=()=>{let j=0;v.phan.forEach((p,n)=>{if(el.currentTime>=p[0]-.05)j=n});[nut,nut2].forEach(ds=>ds.forEach((b,n)=>n===j?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current')))};
+ nut.forEach(b=>b.onclick=()=>nhay(+b.dataset.t));
+ el.ontimeupdate=danh;el.onseeked=danh;el.onerror=()=>document.getElementById('loi').hidden=false}
+function mo(){const v=tat.find(x=>x.id===location.hash.slice(1));v?trangXem(v):trangChu();scrollTo(0,0);if(v&&tua!==null)nhay(tua);tua=null}
+addEventListener('hashchange',mo);mo();
+</script></body></html>
